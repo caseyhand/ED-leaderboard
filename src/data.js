@@ -1,5 +1,35 @@
 export const SEED_WEEKS = [
   {
+    id: "2026-W48",
+    label: "Week of 11/22–11/28",
+    dateRange: "Nov 22–28, 2026",
+    hoursWorked: { E: 16, H: 22, B: 16.5, C: 26, J: 27, V: 24.5, K: 17.5, L: 34, R: 25, N: 16, O: 25, F: 27, M: 16.5, D: 34, U: 0, P: 0, I: 0, A: 0, T: 0, G: 0, Q: 0 },
+    physicians: [
+      { letter: "E", pts: 35, pthr: 2.19, esi1: 0, esi2: 3, esi3: 16, esi4: 16, esi5: 0 },
+      { letter: "H", pts: 48, pthr: 2.18, esi1: 0, esi2: 7, esi3: 23, esi4: 18, esi5: 0 },
+      { letter: "B", pts: 36, pthr: 2.18, esi1: 0, esi2: 4, esi3: 24, esi4: 8, esi5: 0 },
+      { letter: "C", pts: 55, pthr: 2.12, esi1: 0, esi2: 12, esi3: 42, esi4: 1, esi5: 0 },
+      { letter: "J", pts: 57, pthr: 2.11, esi1: 0, esi2: 12, esi3: 37, esi4: 8, esi5: 0 },
+      { letter: "V", pts: 48, pthr: 1.96, esi1: 0, esi2: 13, esi3: 33, esi4: 2, esi5: 0 },
+      { letter: "K", pts: 31, pthr: 1.77, esi1: 1, esi2: 10, esi3: 16, esi4: 4, esi5: 0 },
+      { letter: "L", pts: 60, pthr: 1.76, esi1: 0, esi2: 13, esi3: 43, esi4: 4, esi5: 0 },
+      { letter: "R", pts: 41, pthr: 1.64, esi1: 0, esi2: 13, esi3: 27, esi4: 1, esi5: 0 },
+      { letter: "N", pts: 26, pthr: 1.63, esi1: 0, esi2: 7, esi3: 13, esi4: 5, esi5: 1 },
+      { letter: "O", pts: 40, pthr: 1.60, esi1: 1, esi2: 13, esi3: 24, esi4: 2, esi5: 0 },
+      { letter: "F", pts: 41, pthr: 1.52, esi1: 0, esi2: 17, esi3: 22, esi4: 2, esi5: 0 },
+      { letter: "M", pts: 23, pthr: 1.39, esi1: 0, esi2: 7, esi3: 16, esi4: 0, esi5: 0 },
+      { letter: "D", pts: 39, pthr: 1.15, esi1: 1, esi2: 9, esi3: 29, esi4: 0, esi5: 0 },
+      { letter: "U", pts: 0, pthr: null, esi1: 0, esi2: 0, esi3: 0, esi4: 0, esi5: 0 },
+      { letter: "P", pts: 0, pthr: null, esi1: 0, esi2: 0, esi3: 0, esi4: 0, esi5: 0 },
+      { letter: "I", pts: 0, pthr: null, esi1: 0, esi2: 0, esi3: 0, esi4: 0, esi5: 0 },
+      { letter: "A", pts: 0, pthr: null, esi1: 0, esi2: 0, esi3: 0, esi4: 0, esi5: 0 },
+      { letter: "T", pts: 0, pthr: null, esi1: 0, esi2: 0, esi3: 0, esi4: 0, esi5: 0 },
+      { letter: "G", pts: 0, pthr: null, esi1: 0, esi2: 0, esi3: 0, esi4: 0, esi5: 0 },
+      { letter: "Q", pts: 0, pthr: null, esi1: 0, esi2: 0, esi3: 0, esi4: 0, esi5: 0 },
+    ]
+  },
+
+  {
     id: "2026-W47",
     label: "Week of 11/15–11/21",
     dateRange: "Nov 15–21, 2026",
