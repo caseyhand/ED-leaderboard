@@ -31,8 +31,8 @@ export const SEED_WEEKS = [
 
   {
     id: "2026-W49",
-    label: "Week of 11/29–12/4",
-    dateRange: "Nov 29–Dec 4, 2026",
+    label: "Week of 11/29–12/5",
+    dateRange: "Nov 29–Dec 5, 2026",
     hoursWorked: { L: 30, C: 27, F: 11, J: 17, V: 50, B: 24.5, R: 16.5, T: 8.5, E: 8, N: 25, H: 18, K: 16.5, P: 9, O: 16.5, M: 34, D: 27, Q: 0, I: 0, G: 0, U: 0, A: 0 },
     physicians: [
       { letter: "L", pts: 70, pthr: 2.33, esi1: 0, esi2: 12, esi3: 44, esi4: 14, esi5: 0 },
